@@ -6,9 +6,9 @@
     <meta name="color-scheme" content="dark light" />
     <title>桌边计时器（测试版）</title>
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./assets/popover-DVQqsad-.js"></script>
+    <script type="module" crossorigin src="./assets/popover-CSPxZ6w_.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/timer-core-BOFFT6aN.js">
-    <link rel="stylesheet" crossorigin href="./assets/popover-CU_DNnjk.css">
+    <link rel="stylesheet" crossorigin href="./assets/popover-BRa74bQj.css">
   </head>
   <body>
     <div id="app" class="app" data-status="paused" data-mode="discussion">
@@ -18,8 +18,7 @@
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M5 3H19M5 21H19M7 3V6Q7 9 12 12Q17 15 17 18V21M17 3V6Q17 9 12 12Q7 15 7 18V21M9 7H15M10 18H14"/></svg>
           </span>
           <div class="brand-copy">
-            <h1>桌边计时器 </h1>
-            <p id="modeHint" class="subtitle">正在连接 Owlbear…</p>
+            <h1>桌边计时器</h1>
           </div>
         </div>
         <span id="roleBadge" class="role-badge" hidden></span>
@@ -28,20 +27,27 @@
       <div class="mode-switch" role="group" aria-label="计时模式">
         <button id="modeDiscussion" class="mode-btn" type="button" aria-pressed="true">
           <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M4 4H20V16H11L5 20V16H4ZM8 9H16M8 12H13"/></svg>
-          <span>讨论模式</span>
+          <span>讨论</span>
         </button>
         <button id="modeInitiative" class="mode-btn" type="button" aria-pressed="false">
           <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M4 3L8 4L19 16L16 19L4 7ZM14 21L21 14M17 17L21 21M15 8L19 4L21 3L20 7L17 10M3 14L10 21M3 21L10 14"/></svg>
-          <span>先攻联动</span>
+          <span>先攻</span>
         </button>
       </div>
 
       <main class="content">
         <section class="timer-card" aria-label="倒计时">
-          <div id="ring" class="ring">
+          <svg class="orbits" viewBox="0 0 344 232" fill="none" aria-hidden="true">
+  <defs><linearGradient id="sky"><stop stop-color="#e3bc78" stop-opacity=".12"/><stop offset=".5" stop-color="#f5d69d"/><stop offset="1" stop-color="#e3bc78" stop-opacity=".12"/></linearGradient></defs>
+  <g stroke="url(#sky)" stroke-width=".9">
+    <ellipse cx="172" cy="116" rx="170" ry="43" transform="rotate(-21 172 116)"/>
+    <ellipse cx="172" cy="116" rx="170" ry="43" transform="rotate(21 172 116)"/>
+  </g>
+  <g fill="#efcf91"><path id="star" d="M29 103Q30 115 39 116Q30 117 29 129Q28 117 19 116Q28 115 29 103"/><use href="#star" x="286"/><circle cx="48" cy="44" r="2"/><circle cx="296" cy="188" r="2"/></g>
+</svg><div id="ring" class="ring">
             <svg class="dial" viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="104" stroke="#394357" fill="none" stroke-width="4"/><circle class="arc" cx="110" cy="110" r="104" pathLength="1" transform="rotate(-90 110 110)" fill="none" stroke-width="4" stroke-linecap="round"/><path transform="rotate(0 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(6 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(12 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(18 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(24 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(30 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(36 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(42 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(48 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(54 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(60 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(66 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(72 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(78 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(84 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(90 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(96 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(102 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(108 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(114 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(120 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(126 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(132 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(138 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(144 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(150 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(156 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(162 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(168 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(174 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(180 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(186 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(192 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(198 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(204 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(210 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(216 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(222 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(228 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(234 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(240 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(246 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(252 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(258 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(264 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(270 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(276 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(282 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(288 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(294 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(300 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(306 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(312 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(318 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(324 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(330 110 110)" d="M110 14v9" stroke="#ecd095"/><path transform="rotate(336 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(342 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(348 110 110)" d="M110 14v4" stroke="#536078"/><path transform="rotate(354 110 110)" d="M110 14v4" stroke="#536078"/><path fill="currentColor" d="M110 36L113 46L122 49L113 52L110 62L107 52L98 49L107 46Z M85 49l3 -3 3 3 -3 3Z M129 49l3 -3 3 3 -3 3Z"/></svg><div class="ring-inner">
               <div id="clock" class="clock" role="timer" aria-live="off">03:00</div>
-              <div id="clockLabel" class="clock-label">准备开始</div>
+              <div id="clockLabel" class="clock-label">待开始</div>
             </div>
           </div>
         </section>
@@ -52,8 +58,7 @@
         </section>
         <section class="duration-panel" aria-labelledby="durationTitle">
           <div class="section-head">
-            <h2 id="durationTitle" class="section-title">设置时长</h2>
-            <span class="section-hint"></span>
+            <h2 id="durationTitle" class="section-title">时长</h2>
           </div>
 
           <div class="presets" role="group" aria-label="常用时长">
@@ -74,7 +79,7 @@
               <span>秒</span>
               <input id="secondsInput" type="number" inputmode="numeric" min="0" max="59" step="1" value="0" aria-label="秒数" />
             </label>
-            <button id="applyDuration" class="apply-btn" type="button">应用</button>
+            <button id="applyDuration" class="apply-btn" type="button">设定</button>
           </div>
           <p id="durationError" class="inline-error" role="alert"></p>
         </section>
@@ -87,7 +92,6 @@
         
 
         <p id="msgBar" class="msg-bar" role="alert" hidden></p>
-        <p id="footerNote" class="note"></p>
       </main>
     </div>
   </body>
