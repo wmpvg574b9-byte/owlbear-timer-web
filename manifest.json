@@ -1,6 +1,6 @@
 {
   "name": "桌边计时器（测试版）",
-  "version": "1.0.0-test.4",
+  "version": "1.0.0-test.5",
   "manifest_version": 1,
   "author": "DSH",
   "description": "【私人测试版 · 请勿分发】Owlbear Rodeo 桌边计时器：可配置倒计时、讨论限时，并与 Initiative Tracker（FullPeople）先攻条联动自动重置计时。",
